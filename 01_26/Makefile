@@ -1,8 +1,8 @@
 all: push
 
-TAG = 26-trixie-slim
+TAG = 26
 PREFIX = crpi-8kvyt6flnal17nk5.cn-beijing.personal.cr.aliyuncs.com
-IMAGE_NAME = liveno/node
+IMAGE_NAME = liveno/node.trixie
 
 
 container:
